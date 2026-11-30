@@ -13,9 +13,10 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ In life there is no need to rush to decide (something). ❞</i>
+  <i>❝ You can't be silent and feel jealous of other people's worlds.
+You have to go out and change your own world. ❞</i>
   <br/>
-  <sub>— <b>Hajime Suzamoto</b> · <i>Tada-kun wa Koi wo Shinai</i></sub>
+  <sub>— <b>Shinichi Chiaki</b> · <i>Nodame Cantabile</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
