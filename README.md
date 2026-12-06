@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ [How to die?]It's easy, "Keep Living". (Because) all living creatures will one day die. ❞</i>
+  <i>❝ A remaining sliver of hope, a faint sign of desire will be born from despair. ❞</i>
   <br/>
-  <sub>— <b>Sou</b> · <i>Kino no Tabi: The Beautiful World - The Animated Series</i></sub>
+  <sub>— <b>C.C.</b> · <i>Code Geass: Hangyaku no Lelouch</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
