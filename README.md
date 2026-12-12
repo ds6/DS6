@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ Assuming that everything is your fault is useless thinking. Everyone definitely has limitations. ❞</i>
+  <i>❝ Men who habitually just keep quiet are very boring. ❞</i>
   <br/>
-  <sub>— <b>Sachiko Fujinuma</b> · <i>Boku dake ga Inai Machi</i></sub>
+  <sub>— <b>Winry Rockbell</b> · <i>Fullmetal Alchemist: Brotherhood</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
