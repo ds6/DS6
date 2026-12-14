@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ If you can't choose one, then you just need to look for other options to make the two choices happen. ❞</i>
+  <i>❝ Even though I know everything, that doesn't mean everything goes according to what I want. ❞</i>
   <br/>
-  <sub>— <b>Kazuki Fujisawa</b> · <i>Sakurasou no Pet na Kanojo</i></sub>
+  <sub>— <b>Izuko Gaen</b> · <i>Owarimonogatari</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
