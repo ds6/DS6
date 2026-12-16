@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ My goal in life is to make you a new man who will live happily. ❞</i>
+  <i>❝ I will be a hero for you. ❞</i>
   <br/>
-  <sub>— <b>Rin Tohsaka</b> · <i>Fate/stay night: Unlimited Blade Works 2nd Season</i></sub>
+  <sub>— <b>Shirou Emiya</b> · <i>Fate/stay night Movie: Heaven's Feel - II. Lost Butterfly</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
