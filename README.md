@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ Through letters you can express honest feelings in your heart that are even difficult to express. ❞</i>
+  <i>❝ Every single person who has a pet must feel false happiness ❞</i>
   <br/>
-  <sub>— <b>Violet Evergarden</b> · <i>Violet Evergarden</i></sub>
+  <sub>— <b>Mayumi Nishikino</b> · <i>Bokura wa Minna Kawaisou</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
