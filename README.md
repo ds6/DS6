@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ If you don't want to attract people's attention, don't do anything stupid. ❞</i>
+  <i>❝ A friend is someone who is always there no matter what happens. A friend is someone who can bear sins together. Isn't that what friends call? ❞</i>
   <br/>
-  <sub>— <b>Sakuta Azusagawa</b> · <i>Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai</i></sub>
+  <sub>— <b>Yoshitake Tanaka</b> · <i>Danshi Koukousei no Nichijou</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
