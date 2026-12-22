@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ You're like a cat. When I approached you, you turned around and walked away. When I was hurt, you came close and wanted to share the pain. ❞</i>
+  <i>❝ Absolute goodness is more troublesome than evil. ❞</i>
   <br/>
-  <sub>— <b>Kousei Arima</b> · <i>Shigatsu wa Kimi no Uso</i></sub>
+  <sub>— <b>Amatsuyu Kisaragi</b> · <i>Ore wo Suki nano wa Omae dake ka yo</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
