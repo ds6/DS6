@@ -13,10 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ You can't be silent and feel jealous of other people's worlds.
-You have to go out and change your own world. ❞</i>
+  <i>❝ Whatever the problem, it should be discussed first. ❞</i>
   <br/>
-  <sub>— <b>Shinichi Chiaki</b> · <i>Nodame Cantabile</i></sub>
+  <sub>— <b>Megumi Katou</b> · <i>Saenai Heroine no Sodatekata ♭</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
