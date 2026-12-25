@@ -13,9 +13,11 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ A person who intends to kill his own father has no right to be King. ❞</i>
+  <i>❝ Just because you're unlucky doesn't mean you have to suffer.
+Just because it's unpleasant doesn't mean you have to hate it.
+Whatever happens to you, stay happy. ❞</i>
   <br/>
-  <sub>— <b>Shizu</b> · <i>Kino no Tabi: The Beautiful World - The Animated Series</i></sub>
+  <sub>— <b>Koyomi Araragi</b> · <i>Nekomonogatari: Kuro</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
