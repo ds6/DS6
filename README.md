@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ Those words have two sides. Not everything said is the same as what you want to say. ❞</i>
+  <i>❝ A person who intends to kill his own father has no right to be King. ❞</i>
   <br/>
-  <sub>— <b>Cattleya Baudelaire</b> · <i>Violet Evergarden</i></sub>
+  <sub>— <b>Shizu</b> · <i>Kino no Tabi: The Beautiful World - The Animated Series</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
