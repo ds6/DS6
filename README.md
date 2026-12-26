@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ A person who discards himself does not deserve to look down on others. ❞</i>
+  <i>❝ If Japan lost the war, people would swear allegiance simultaneously to what was completely different before (oath of allegiance to the country that defeated it). ❞</i>
   <br/>
-  <sub>— <b>Touka Scott</b> · <i>Yuusha ga Shinda!</i></sub>
+  <sub>— <b>Kaminaga</b> · <i>Joker Game</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
