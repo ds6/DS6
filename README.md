@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ If my magic can make someone happy, I don't think it's wrong to try it. ❞</i>
+  <i>❝ A person wouldn't fight that hard if he didn't like it. ❞</i>
   <br/>
-  <sub>— <b>Hitomi Tsukishiro</b> · <i>Irozuku Sekai no Ashita kara</i></sub>
+  <sub>— <b>Keiko Ayano</b> · <i>Sword Art Online</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
