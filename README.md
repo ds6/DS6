@@ -13,9 +13,10 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ A person's appearance depends on two things, expression and body posture. ❞</i>
+  <i>❝ Question: What does "believe" mean?
+Answer: don't mind even if you are betrayed, don't regret even if you are betrayed. ❞</i>
   <br/>
-  <sub>— <b>Aoi Hinami</b> · <i>Jaku-Chara Tomozaki-kun</i></sub>
+  <sub>— <b>Boku</b> · <i>Kubikiri Cycle: Aoiro Savant to Zaregototsukai</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
