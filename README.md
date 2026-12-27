@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ Young people should try to get a variety of experiences. ❞</i>
+  <i>❝ A person's appearance depends on two things, expression and body posture. ❞</i>
   <br/>
-  <sub>— <b>Tachibana</b> · <i>UQ Holder!: Mahou Sensei Negima! 2</i></sub>
+  <sub>— <b>Aoi Hinami</b> · <i>Jaku-Chara Tomozaki-kun</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
