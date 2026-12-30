@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ The world of cooking is too deep and wide compared to our short lives. Even if you keep studying it all your life, you still won't reach the limit ❞</i>
+  <i>❝ An apology is an acknowledgment of a wrong done to ask for forgiveness. ❞</i>
   <br/>
-  <sub>— <b>Eishi Tsukasa</b> · <i>Shokugeki no Souma: Ni no Sara OVA</i></sub>
+  <sub>— <b>Violet Evergarden</b> · <i>Violet Evergarden</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
