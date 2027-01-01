@@ -13,9 +13,9 @@
   <br/><br/>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20Quote%20of%20the%20Day%20%E2%9C%A6-ffffff?style=flat&logoColor=%232b88d5&labelColor=ffffff&color=2b88d5&link=https%3A%2F%2Fniju.eu" />
   <br/><br/>
-  <i>❝ If you don't have a big desire, you won't be able to become a famous manga artist. ❞</i>
+  <i>❝ Humans are stupid creatures. They cannot maintain their self-esteem. Therefore they are easily blinded by greed. ❞</i>
   <br/>
-  <sub>— <b>Yoshihisa Heishi</b> · <i>Bakuman.</i></sub>
+  <sub>— <b>Minami Yamamoto</b> · <i>Joshikousei no Mudazukai</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=100:2b88d5,100:2b88d5&height=2&width=60%" />
   <br/>
